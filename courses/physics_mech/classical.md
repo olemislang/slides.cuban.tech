@@ -389,10 +389,195 @@ sin 2&phi;<sub style="font-size:50%">0</sub>
 
 ---
 
-## Peso
+## Fuerzas de reacci&oacute;n
 
-- Fuerza dirigida hacia abajo
-- Atracci&oacute;n de la Tierra
+- Peso
+  * Fuerza debida a la gravedad ejercida sobre el soporte
+  * Normal a la superficie de soporte
+- Fuerza normal
+  * Reacci&oacute;n sobre el cuerpo debida al peso
+- Tensi&oacute;n
+  * Cada elemento infinitesimal
+    + hala y es halado por los elementos vecinos
+  * Fuerza a ambos lados de una cuerda que se tensa
 
+---
+
+## Sistems de referencia no inerciales
+
+- Asociados a cuerpos con cierta aceleraci&oacute;n
+  * respecto a un sistema de referencia inercial
+  * Ejemplos
+    + centro de masas de un cuerpo en movimiento
+    + los ubicados en un punto de un planeta que rota sobre su eje
+    + un auto que se mueve
+
+---
+
+## Pseudo-fuerzas
+
+![Desplazamiento de un van](../../img/sist_noinertial.png)
+
+- Necesarias para aplicar las leyes de Newton en sistemas no inerciales
+- No se pueden asociar a ning&uacute;n objeto
+  * en el entorno donde act&uacute;an
+- No se justifica la tercera ley de Newton
+
+---
+
+## Fuerza centr&iacute;fuga
+
+- Sistema sigue trayectoria curva
+- Compensa la fuerza centr&iacute;peta en un sistema inercial
+    - Movimiento alej&aacute;ndose del centro de rotaci&oacute;n
+
+---
+
+## Fuerza de Coriolis
+
+![Centro de bajas presiones](../../img/meteo_lowc.png)
+
+---
+
+## Fuerzas impulsivas
+
+![Fuerzas impulsivas](../../img/force_impulsive.png)
+
+- De naturaleza compleja. Dif&iacute;cil de medir y estudiar
+- Act&uacute;an durante un tiempo muy corto
+  * ... comparado con el tiempo de observaci&oacute;n
+
+---
+
+## Impulso
+
+![Fuerzas impulsivas](../../img/force_impulsive.png)
+
+**J** = <span style="font-size:125%">&int;</span><sub style="font-size:50%">t<sub style="font-size:50%">i</sub></sub><sup style="font-size:50%">t<sub style="font-size:50%">f</sub></sup> **F** dt
+
+- Depende de
+  * la magnitud de la fuerza
+  * la duraci&oacute;n de su aplicaci&oacute;n
+
+---
+
+## Impulso vs cantidad de movimiento
+
+&Delta;**p** = **J**
+
+- Durante un intervalo son iguales
+  * El impulso de la fuerza que act&uacute;a sobre una pàrt&iacute;cula
+  * la variaci&oacute;n de la cantidad de movimiento
+
+---
+
+## Ley de consevaci&oacute;n de la cantidad de movimiento
+
+- Fuerza externa actuando sobre un sistema es `0`
+- La cantidad de movimiento total se mantiene constante
+
+---
+
+## Colisiones
+
+![Colisiones](../../img/collisions.png)
+
+---
+
+## Colisiones inel&aacute;sticas
+
+![Colisiones en 1D](../../img/collisions_1d.png)
+
+- Coordenadas CM
+- Los cuerpos rebotan
+  * menor cantidad de movimiento
+- Cuerpos no r&iacute;gidos e.g. pelota de baseball
+
+---
+
+## Colisiones completamente inel&aacute;sticas
+
+![Colisiones en 1D](../../img/collisions_1d.png)
+
+- Coordenadas CM
+- Los cuerpos permanecen en reposo
+- Cuerpos no r&iacute;gidos e.g. pelota de baseball
+
+---
+
+## Colisiones explosivas
+
+![Colisiones en 1D](../../img/collisions_1d.png)
+
+- Coordenadas CM
+- Aumenta la cantidad de movimiento
+- Resortes o explosivos
+
+---
+
+## Colisiones el&aacute;stica
+
+![Colisiones en 1D](../../img/collisions_1d.png)
+
+- Coordenadas CM
+- Velocidades
+  * cambian en direcci&oacute;n
+  * misma magnitud
+
+--
+
+## Velocidad final  
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+**v<sub style="font-size:50%">1f</sub>** = &minus;**v<sub style="font-size:50%">1i</sub>** + 2
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+m<sub style="font-size:50%">1</sub> **v<sub style="font-size:50%">1i</sub>** + m<sub style="font-size:50%">2</sub> **v<sub style="font-size:50%">2i</sub>**
+        </td></tr>
+        <tr><td style="text-align:center">
+m<sub style="font-size:50%">1</sub> + m<sub style="font-size:50%">2</sub> 
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px">
+= 
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+m<sub style="font-size:50%">1</sub> &minus; m<sub style="font-size:50%">2</sub>
+        </td></tr>
+        <tr><td style="text-align:center">
+m<sub style="font-size:50%">1</sub> + m<sub style="font-size:50%">2</sub> 
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle">
+**v<sub style="font-size:50%">1i</sub>** +
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+2 m<sub style="font-size:50%">2</sub>
+        </td></tr>
+        <tr><td style="text-align:center">
+m<sub style="font-size:50%">1</sub> + m<sub style="font-size:50%">2</sub> 
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-right:0px">
+**v<sub style="font-size:50%">2i</sub>** 
+    </td>
+  </tr>
+</table>
 
 
