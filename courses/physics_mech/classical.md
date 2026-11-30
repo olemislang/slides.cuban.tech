@@ -12,9 +12,9 @@
 - Movimiento en una, dos o tres dimensiones
 - Aplicaciones de las Leyes de Newton
 - Sistemas de referencia inerciales. Pseudo-fuerzas
-- Limitaciones de las Leyes de Newton
 - Cantidad de movimiento. Colisiones
 - Sistemas de part&iacute;culas
+- Limitaciones de las Leyes de Newton
 
 ---
 
@@ -580,4 +580,119 @@ m<sub style="font-size:50%">1</sub> + m<sub style="font-size:50%">2</sub>
   </tr>
 </table>
 
+---
+
+## Movimiento complejo de un cuerpo
+
+![Malabaristas](../../img/baton.png)
+
+- Todas las partes no se mueven de la misma forma
+- Dos movimientos simult&aacute;neos
+  * traslaci&oacute;n como proyectil
+  * rotaci&oacute;n del cuerpo r&iacute;gido
+
+---
+
+## Sistema de part&iacute;culas
+
+![Sistema de dos part&iacute;culas](../../img/rot_rod.png)
+
+---
+
+## Centro de masas
+
+Sistema de part&iacute;culas
+
+![Centro de masas](../../img/center_mass.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px;">
+**r<sub style="font-size:50%">CM</sub>** =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+<span style="font-size:125%">&Sigma;</span>
+m<sub style="font-size:50%">i</sub> **r<sub style="font-size:50%">i</sub>**
+        </td></tr>
+        <tr><td>
+<span style="font-size:125%">&Sigma;</span>
+m<sub style="font-size:50%">i</sub>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Centro de masas
+
+S&oacute;lido r&iacute;gido
+
+![Centro de masas](../../img/rot_mass_dist.webp)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px;">
+**r<sub style="font-size:50%">CM</sub>** =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+<span style="font-size:125%">&int;</span>
+**r** dm
+        </td></tr>
+        <tr><td style="text-align:center">
+m
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Centro de masas por partes
+
+![Objeto con hueco](../../img/center_mass_parts.png)
+
+- Centro de masas del total coincide icon el calculado como si toda la masa de cada parte estuviera concentrada en el correspondiente centro de masas
+
+---
+
+## Cantidad de movimiento
+
+Sistema de part&iacute;culas
+
+![Proyectil de racimo](../../img/proj_split.png)
+
+**P** = <span style="font-size:125%">&Sigma;</span> m<sub style="font-size:50%">i</sub> **v<sub style="font-size:50%">CM</sub>**
+
+---
+
+## Segunda ley de Newton
+
+Sistema de part&iacute;culas
+
+![Proyectil de racimo](../../img/proj_split.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+<span style="font-size:125%">&Sigma;</span> **F<sub style="font-size:50%">ext</sub>** = <span style="font-size:125%">&Sigma;</span> m<sub style="font-size:50%">i</sub> **a**<sub style="font-size:50%">CM</sub> = 
+    </td>
+    <td style="vertical-align: top; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+d**P**
+        </td></tr>
+        <tr><td style="text-align:center">
+dt
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
