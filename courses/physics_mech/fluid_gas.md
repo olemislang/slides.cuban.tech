@@ -120,6 +120,18 @@ Diferencias
 
 ## Ejemplos de valores de presi&oacute;n
 
+| **Sistema** | **Presi&oacute;n (Pa)** |
+|-------------|-------------------------|
+| Centro del sol | 2 &times; 10<sup style="font-size:50%">16</sup> |
+| Centro de la Tierra | 4 &times; 10<sup style="font-size:50%">11</sup> |
+| Mayor presi&oacute;n obtenida en laboratorio | 1.5 &times; 10<sup style="font-size:50%">10</sup> |
+| Fosa oce&aacute;nica m&aacute;s profunda | 1.1 &times; 10<sup style="font-size:50%">8</sup> |
+| Atm&oacute;sfera al nivel del mar | 1.0 &times; 10<sup style="font-size:50%">5</sup> |
+| Presi&oacute;n arterial normal | 1.6 &times; 10<sup style="font-size:50%">4</sup> |
+| Sonido m&aacute;s alto tolerable | 30 |
+| Sonido m&aacute;s bajo detactable | 3.0 &times; 10<sup style="font-size:50%">&minus;5</sup> |
+| Mejor vac&iacute;o logrado en laboratorio | 1.0 &times; 10<sup style="font-size:50%">&minus;12</sup> |
+
 ---
 
 ## Densidad
@@ -146,6 +158,34 @@ Diferencias
 
 ## Ejemplos de valores de densidad
 
+| **Material** | **Densidad (kg/m<sup style="font-size:50%">2</sup>)** |
+|--------------|-------------------------------------------------------|
+| Mejor vac&iacute;o en laboratorio | 1.0 &times; 10<sup style="font-size:50%">&minus;17</sup> |
+| Aire (20&deg;C, 1 atm) | 1.21 |
+| Aire (20&deg;C, 50 atm) | 60.5 |
+| Styrofoam | 1.0 &times; 10<sup style="font-size:50%">2</sup> |
+| Hielo | 0.917 &times; 10<sup style="font-size:50%">3</sup> |
+| Agua (20&deg;C, 1 atm) | 0.998 &times; 10<sup style="font-size:50%">3</sup> |
+| Agua (20&deg;C, 50 atm) | 1.0 &times; 10<sup style="font-size:50%">3</sup> |
+| Agua de mar (20&deg;C, 1 atm) | 1.024 &times; 10<sup style="font-size:50%">3</sup> |
+| Hierro | 7.8 &times; 10<sup style="font-size:50%">3</sup> |
+
+--
+
+## Ejemplos de densidad en astronom&iacute;a
+
+| **Objeto** | **Densidad (kg/m<sup style="font-size:50%">2</sup>)** |
+|--------------|-------------------------------------------------------|
+| Mercurio | 13.6 &times; 10<sup style="font-size:50%">3</sup> |
+| Tierra (promedio) | 5.5 &times; 10<sup style="font-size:50%">3</sup> |
+| Tierra (centro) | 9,5 &times; 10<sup style="font-size:50%">3</sup> |
+| Tierra (corteza) | 2.8 &times; 10<sup style="font-size:50%">3</sup> |
+| Sol (promedio) | 1.4 &times; 10<sup style="font-size:50%">3</sup> |
+| Sol (centro) | 1.6 &times; 10<sup style="font-size:50%">5</sup> |
+| Estrella enana blanca (centro) | 1.0 &times; 10<sup style="font-size:50%">10</sup> |
+| Uranio (n&uacute;cleo) | 3.0 &times; 10<sup style="font-size:50%">17</sup> |
+| Estrella de neutrones (centro) | 1.0 &times; 10<sup style="font-size:50%">18</sup> |
+| Hoyo negro | 1.0 &times; 10<sup style="font-size:50%">19</sup> |
 
 ---
 
@@ -210,6 +250,18 @@ d&rho;
 --
 
 ## Ejemplos de m&oacute;dulo de compresibilidad
+
+| **Material** | **B (GPa)** | **B(Mpsi)** |
+|--------------|-------------|-------------|
+| Diamante (4K) | 443 | 64 |
+| Alumina | 162 &plusmn; 14 | 23.5 |
+| Acero | 160 | 23.2 |
+| Granito | 50 | 7.3 |
+| Vidrio | 35 a 55 | 5.8 |
+| Grafito 2H (mono-cristalino) | 34 | 4.9 |
+| Cloruro de sodio | 24.42 | 3.542 |
+| Goma | 1.5 a 2 | 0.22 a 0.29 |
+| Arena | 0.7 | 0.1 |
 
 ---
 
@@ -411,7 +463,7 @@ Real vs modelo te&oacute;rico
   * se mueve en la misma direcci&oacute;n
   * sigue la misma trayectoria
 - No se cruzan
-- El vector velocidad en el un punto es tangente
+- El vector velocidad en cada punto es tangente
 
 ---
 
@@ -422,7 +474,7 @@ Real vs modelo te&oacute;rico
 - Conjunto contiguo y denso de l&iacute;neas de flujo
 - El fluido no cruza la frontera
   * lo que entra en un extremo sale por el otro
-- Estrecho como para que **v** constante en la seci&oacute;n transversal
+- Estrecho para que **v** constante en la seci&oacute;n transversal
 
 ---
 
@@ -702,6 +754,18 @@ dt
 --
 
 ## Ejemplos de coeficientes de viscosidad
+
+| **Fluido** | **&eta; (N &middot; s/m<sup style="font-size:50%">2</sup>)** |
+|------------|-------------------------------------------------------------|
+| Glicerina (20&deg;C) | 1.5 |
+| Aceite de motor (0&deg;C) | 0.11 |
+| Aceite de motor (20&deg;C) | 0.03 |
+| Sangre (37&deg;C) | 4.0 &times; 10<sup style="font-size:50%">&minus;3</sup> |
+| Agua (20&deg;C) | 1.0 &times; 10<sup style="font-size:50%">&minus;3</sup> |
+| Agua (90&deg;C) | 0.32 &times; 10<sup style="font-size:50%"></sup> |
+| Gasolina (20&deg;C) | 2.9 &times; 10<sup style="font-size:50%">&minus;4</sup> |
+| Aire (20&deg;C) | 1.8 &times; 10<sup style="font-size:50%">&minus;5</sup> |
+| CO<sub style="font-size:50%">2</sub> (20&deg;C) | 1.5 &times; 10<sup style="font-size:50%">&minus;5</sup> |
 
 ---
 
