@@ -271,11 +271,205 @@ t - ux/`c`<sup style="font-size:50%">2</sup>
 
 ---
 
-## Momento lineal relativista
+## Resumen de transformaciones de Lorentz
+
+![Escenario de relatividad](../../img/rel_coords.png)
+
+| **Directa** | **Inversa** | **Intervalo** | **Intervalo inversa** |
+|-------------|-------------|---------------|-----------------------|
+| <small>t' = &gamma;(t - ux/c<sup style="font-size:50%; baseline-shift:super">2</sup>)</small> | <small>t = &gamma;(t' + ux'/c<sup style="font-size:50%; baseline-shift:super">2</sup>)</small> | <small>&Delta;t' = &gamma;(&Delta;t - u&Delta;x/c<sup style="font-size:50%; baseline-shift:super">2</sup>)</small> | <small>&Delta;t = &gamma;(&Delta;t' + u&Delta;x'/c<sup style="font-size:50%; baseline-shift:super">2</sup>)</small> |
+| <small>x' = &gamma;(x &minus; ut)</small> | <small>x = &gamma;(x' + ut')</small> | <small>&Delta;x' = &gamma;(&Delta;x &minus; u&Delta;t)</small> | <small>&Delta;x = &gamma;(&Delta;x' + u&Delta;t')</small> |
+| <small>y' = y</small> | <small>y = y'</small> | <small>&Delta;y' = &Delta;y</small> | <small>&Delta;y = &Delta;y'</small> |
+| <small>z' = z</small> | <small>z = z'</small> | <small>&Delta;z' = &Delta;z</small> | <small>&Delta;z = &Delta;z'</small> |
 
 ---
 
-## Energ&iacute;a relativista
+## Transformaci&oacute;n de las velocidades
 
-----
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v'<sub style="font-size:50%">x</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+v<sub style="font-size:50%">x</sub> - u
+          </td>
+        </tr>
+        <tr><td>
+&radic;<span style="border-top:2px solid">`1` - uv<sub style="font-size:50%">x</sub> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v'<sub style="font-size:50%">y</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+v<sub style="font-size:50%">y</sub>
+          </td>
+        </tr>
+        <tr><td>
+&gamma; &radic;<span style="border-top:2px solid">`1` - uv<sub style="font-size:50%">x</sub> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v'<sub style="font-size:50%">z</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+v<sub style="font-size:50%">z</sub>
+          </td>
+        </tr>
+        <tr><td>
+&gamma; &radic;<span style="border-top:2px solid">`1` - uv<sub style="font-size:50%">x</sub> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+--
+
+## Transformaci&oacute;n inversa de las velocidades
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v<sub style="font-size:50%">x</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+v'<sub style="font-size:50%">x</sub> + u
+          </td>
+        </tr>
+        <tr><td>
+&radic;<span style="border-top:2px solid">`1` + uv'<sub style="font-size:50%">x</sub> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v<sub style="font-size:50%">y</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+v'<sub style="font-size:50%">y</sub>
+          </td>
+        </tr>
+        <tr><td>
+&gamma; &radic;<span style="border-top:2px solid">`1` + uv'<sub style="font-size:50%">x</sub> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v<sub style="font-size:50%">z</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+v'<sub style="font-size:50%">z</sub>
+          </td>
+        </tr>
+        <tr><td>
+&gamma; &radic;<span style="border-top:2px solid">`1` + uv'<sub style="font-size:50%">x</sub> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Cantidad de movimiento relativista
+
+![Cantidad de movimiento vs velocidad &times; masa (electron)](../../img/spec_rel_momentum.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+**p** =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+m **v**
+          </td>
+        </tr>
+        <tr><td>
+&radic;<span style="border-top:2px solid">`1` - v<sup style="font-size:50%">2</sup> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Energ&iacute;a cin&ecute;tica relativista
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+E<sub style="font-size:50%">c</sub> = E - E<sub style="font-size:50%">0</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+mc<sup style="font-size:50%">2</sup>
+          </td>
+        </tr>
+        <tr><td>
+&radic;<span style="border-top:2px solid">`1` - v<sup style="font-size:50%">2</sup> / `c`<sup style="font-size:50%">2</sup>
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-right:0px">
+&minus; mc<sup style="font-size:50%">2</sup>
+    </td>
+  </tr>
+</table>
+
+- E<sub style="font-size:50%">0</sub> = mc<sup style="font-size:50%">2</sup> : energ&iacute;a en reposo
+- E : Energ&iacute;a total relativista
+
+---
+
+## Conservaci&oacute;n de la energ&iacute;a
+
+- Sistema de part&iacute;culas aislado
+- La energ&iacute;a total relativista se mantiene constante
 
