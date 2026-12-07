@@ -10,6 +10,7 @@
 - [Campo de fuerzas centrales. Gravitaci&oacute;n universal](gravity.html)
 - [Fricci&oacute;n y fuerzas no conservativas](nocons.html)
 - [Est&aacute;tica y din&aacute;mica de fluidos](fluid_gas.html)
-- [Oscilaciones y ondas](waves.html)
+- [Sistemas oscilatorios](oscillations.html)
+- [Ondas](waves.html)
 - [Teor&iacute;a Especial de la Relatividad](spec_rel.html)
 
