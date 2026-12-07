@@ -693,31 +693,57 @@ dt
       </table>
     </td>
     <td style="vertical-align:middle">
-      +
-    </td>
-    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
-      <table>
-        <tr style="border-bottom: 1px solid white"><td>
-k
-        </td></tr>
-        <tr><td>
-m
-        </td></tr>
-      </table>
-    </td>
-    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
-      x = `0`
+      + k x = `0`
     </td>
   </tr>
 </table>
 
 --
 
-## Movimiento arm&oacute;nico amortiguado
+## Oscilador amortiguado. Magnitudes
+
+- Coeficiente de amortiguaci&oacute;n cr&iacute;tico
+  * &zeta;<sub style="font-size:50%">c</sub> = 2 <span style="font-size: 125%">&radic;</span><span style="border-top: 2px solid">k m</span>
+- Coeficiente de amortiguaci&oacute;n
+  * &zeta; = b / &zeta;<sub style="font-size:50%">c</sub>
+- Constante de tiempo : &tau; = 2m / b
+- Tasa de atenuaci&oacute;n : &lambda; = 1 / &tau;
+- Frecuencia natural : &omega;<sub style="font-size:50%">n</sub> = <span style="font-size: 125%">&radic;</span><span style="border-top: 2px solid">k / m</span>
+- Factor de calidad
+  * Q = `1` / (2&zeta;) = <span style="font-size: 125%">&radic;</span><span style="border-top: 2px solid">k m</span> / b
+- Decrecimiento logar&iacute;tmico (&delta;)
+  * &zeta; = &delta; / <span style="font-size: 125%">&radic;</span><span style="border-top: 2px solid">&delta;&sup2; + 4&pi;&sup2;</span>
+
+--
+
+## Oscilador amortiguado. Soluci&oacute;n general
+
+x(t) = Ce<sup style="font-size:50%">&minus; &omega;<sub style="font-size:50%">n</sub>
+<span style="font-size:150%">(</span>&zeta; &plusmn; i<span style="font-size: 125%">&radic;</span><span style="border-top: 2px solid">1 &minus; &zeta;&sup2;</span> <span style="font-size:150%">)</span>
+</sup>
+
+- C &isin; &complexes;
+- Casos
+  * &zeta; = `0` : No amortiguado = MAS
+  * `0` &leq; &zeta; &lt; `1` : Sub-amortiguado
+  * &zeta; = `1` : Amortiguamiento cr&iacute;tico
+  * &zeta; &gt; 1 : Sobre-amortiguado
+
+--
+
+## Influencia del coeficiente de amortiguaci&oacute;n
+
+<div style="display: inline-block; background-color: white">
+![Gr&aacute;fica de variaciones de &zeta;](../../img/osc_damping_ratios.webp)
+</div>
+
+--
+
+## Movimiento arm&oacute;nico sub-amortiguado
 
 Ecuaciones de movimiento
 
-![Gr&aacute;ficas de posici&oacute;n](../../img/osc_damped_pos.png)
+![Gr&aacute;ficas de posici&oacute;n](../../img/osc_underdamped_pos.png)
 
 x(t) = x<sub style="font-size:50%">m</sub> e<sup style="font-size:50%">&minus;bt/2m</sup> cos (&omega;' t + &phi;)
 
@@ -761,13 +787,51 @@ b
   </tr>
 </table>
 
+--
+
+## Movimiento arm&oacute;nico sobre-amortiguado
+
+Ecuaciones de movimiento
+
+![Gr&aacute;ficas de posici&oacute;n](../../img/osc_overdamped_pos.png)
+
+x(t) = A<sub style="font-size:50%">1</sub> e<sup style="font-size:50%">&lambda;<sub style="font-size:50%">1</sub>t</sup> + A<sub style="font-size:50%">2</sub> e<sup style="font-size:50%">&lambda;<sub style="font-size:50%">2</sub>t</sup>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+&lambda;<sub style="font-size:50%">1,2</sub> =
+    </td>
+    <td style="vertical-align: top">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+&minus;b &plusmn; <span style="font-size: 125%">&radic;</span><span style="border-top: 2px solid">b&sup2; &minus; 4km</span>
+        </td></tr>
+        <tr>
+          <td style="text-align: center">
+2m
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+--
+
+## Oscilaci&oacute;n con amortiguamiento cr&iacute;tico
+
+![Gr&aacute;ficas de posici&oacute;n](../../img/osc_cdamped_pos.png)
+
+- Ca&iacute;da m&aacute;s r&aacute;pida hacia equilibrio sin sobrepasarlo
+
+x(t) = A<sub style="font-size:50%">1</sub> e<sup style="font-size:50%">(&minus;b/2m) &middot; t</sup> + A<sub style="font-size:50%">2</sub>t e<sup style="font-size:50%">(&minus;b/2m) &middot; t</sup>
+
 ---
 
 ## Oscilaciones forzadas
 
 ![Tacoma Narrows bridge](../../img/bridge_tacoma_narrows.png)
-
-
 
 <table>
   <tr>
@@ -803,9 +867,9 @@ dt
   </tr>
 </table>
 
---
+---
 
-## Oscilaciones forzadas. Soluciones
+## Oscilaciones forzadas. Posici&oacute;n
 
 <table>
   <tr>
@@ -851,9 +915,100 @@ G
   </tr>
 </table>
 
+--
+
+## Oscilaciones forzadas. N&uacute;meros complejos
+
+<table>
+  <tr>
+    <td style="vertical-align:middle">
+x(t) = 
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+F<sub style="font-size:50%">m</sub>
+          </td>
+        </tr>
+        <tr><td>
+k &minus; m&omega;''&sup2; + `i`b&omega;''
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle">
+e<sup style="font-size:50%">`i`&omega;''t</sup>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle">
+x<sub style="font-size:50%">m</sub> = 
+    </td>
+    <td style="border-left:2px solid;"></td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+F<sub style="font-size:50%">m</sub>
+          </td>
+        </tr>
+        <tr><td>
+k &minus; m&omega;''&sup2; + `i`b&omega;''
+        </td></tr>
+      </table>
+    </td>
+    <td style="border-right:2px solid;"></td>
+  </tr>
+</table>
+
 ---
 
-## Resonancia
+## Respuesta en frecuencia. Resonancia
 
 ![Resonancia](../../img/resonance.png)
+
+--
+
+## Resonancia y factor de calidad (Q)
+
+![Respuesta en frecuencia normalizada](../../img/resonance_q.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle">
+x<sub style="font-size:50%">m</sub> = 
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+F<sub style="font-size:50%">m</sub>
+          </td>
+        </tr>
+        <tr><td>
+k
+        </td></tr>
+      </table>
+    </td>
+    <td style="border-left:2px solid;"></td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+`1`
+          </td>
+        </tr>
+        <tr><td>
+`1` &minus; (&omega;''/&omega;<sub style="font-size:50%">n</sub>)&sup2; + `i` (&omega;''/&omega;) &middot; (`1` / Q)
+        </td></tr>
+      </table>
+    </td>
+    <td style="border-right:2px solid;"></td>
+  </tr>
+</table>
+
+
 
