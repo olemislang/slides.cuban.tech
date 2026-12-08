@@ -9,13 +9,8 @@
 
 - Sistemas oscilatorios
 - Movimiento arm&oacute;nico simple
+- Movimiento arm&oacute;nico amortiguado
 - Movimiento arm&oacute;nico forzado. Resonancia
-- Ondas mec&aacute;nicas. Tipos de ondas
-- Ondas viajeras. Ecuaci&oacute;n de la onda
-- Principio de superposici&oacute;n
-  * Interferencia
-  * Ondas est&aacute;ticas
-- Ondas sonoras
 
 ---
 
