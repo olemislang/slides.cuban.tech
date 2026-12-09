@@ -765,5 +765,35 @@ ln x
   </tr>
 </table>
 
+--
+
+## Logaritmo integral (cont.)
+
+![Gr&aacute;fico de funci&oacute;](../../img/function_sgn_li.png)
+
+<table>
+  <tr>
+    <td style="padding-left:0px; padding-right:0px">
+<span style="font-size: 250%">&int;</span>
+<sub style="font-size:50%; baseline-shift:bottom">0</sub>
+<sup style="font-size:50%; baseline-shift:top; position:relative; left:-15px">z</sup>
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white">
+          <td style="text-align: center">
+dx
+        </td></tr>
+        <tr><td style="text-align: center">
+ln &#124; x &#124;
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+= sgn(z) li(z) 
+    </td>
+  </tr>
+</table>
+
 
 
