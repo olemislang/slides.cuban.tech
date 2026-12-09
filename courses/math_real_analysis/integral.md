@@ -636,16 +636,60 @@ x + `a`
 ## Integrales incalculables
 
 - No pueden ser expresadas mediante un n&uacute;mero finito de operaciones que involucren funciones elementales
-- Ejemplos
 
-<span style="font-size:150%">&int;</span> e<sup style="font-size:70%">-x<sup style="font-size:70%">2</sup></sup> dx
+--
+
+## [Funci&oacute;n de error de Gauss](https://mathworld.wolfram.com/Erf.html)
+
+<div style="display:inline-block; background-color:white">
+![Gr&aacute;fico de funci&oacute;](../../img/function_Erf.svg)
+</div>
 
 <table>
   <tr>
-    <td style="font-size: 250%; padding-left:0px; padding-right:0px">&int;</td>
-    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+erf(z) =
+    </td>
+    <td style="vertical-align: top">
       <table>
         <tr style="border-bottom: 1px solid white"><td>
+2
+        </td></tr>
+        <tr><td style="text-align: center">
+&radic;<span style="border-top: 2px solid">&pi;</span>
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+<span style="font-size:150%">&int;</span>
+<sub style="font-size:50%; baseline-shift:bottom">0</sub>
+<sup style="font-size:50%; baseline-shift:top; position:relative; left:-15px">z</sup>
+e<sup style="font-size:70%">-x<sup style="font-size:70%">2</sup></sup> dx
+    </td>
+  </tr>
+</table>
+
+--
+
+## [Seno integral](https://mathworld.wolfram.com/SineIntegral.html)
+
+<div style="display:inline-block; background-color:white">
+![Gr&aacute;fico de funci&oacute;](../../img/function_SinIntegral.svg)
+</div>
+
+<table>
+  <tr>
+    <td style="vertical-align: middle; padding-left:0px; padding-right:0px">
+Si(z) =
+    </td>
+    <td style="padding-left:0px; padding-right:0px">
+<span style="font-size: 250%">&int;</span>
+<sub style="font-size:50%; baseline-shift:bottom">0</sub>
+<sup style="font-size:50%; baseline-shift:top; position:relative; left:-15px">z</sup>
+    </td>
+    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
 sin x
         </td></tr>
         <tr><td style="text-align: center">
@@ -657,12 +701,27 @@ x
   </tr>
 </table>
 
+--
+
+## [Coseno integral](https://mathworld.wolfram.com/CosineIntegral.html)
+
+<div style="display:inline-block; background-color:white">
+![Gr&aacute;fico de funci&oacute;](../../img/function_CosIntegral.svg)
+</div>
+
 <table>
   <tr>
-    <td style="font-size: 250%; padding-left:0px; padding-right:0px">&int;</td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+Ci(z) = &minus;
+    </td>
+    <td style="padding-left:0px; padding-right:0px">
+<span style="font-size: 250%">&int;</span>
+<sub style="font-size:50%; baseline-shift:bottom">z</sub>
+<sup style="font-size:50%; baseline-shift:top; position:relative; left:-15px">&infin;</sup>
+    </td>
     <td style="vertical-align: top; padding-left:0px; padding-right:0px">
       <table>
-        <tr style="border-bottom: 1px solid white"><td>
+        <tr style="border-bottom: 2px solid white"><td>
 cos x
         </td></tr>
         <tr><td style="text-align: center">
@@ -674,17 +733,32 @@ x
   </tr>
 </table>
 
+--
+
+## [Logarithmo Integral](https://mathworld.wolfram.com/LogarithmicIntegral.html)
+
+<div style="display:inline-block; background-color:white">
+![Gr&aacute;fico de funci&oacute;](../../img/function_LogIntegral.svg)
+</div>
+
 <table>
   <tr>
-    <td style="font-size: 250%; padding-left:0px; padding-right:0px">&int;</td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+li(z) =
+    </td>
+    <td style="padding-left:0px; padding-right:0px">
+<span style="font-size: 250%">&int;</span>
+<sub style="font-size:50%; baseline-shift:bottom">0</sub>
+<sup style="font-size:50%; baseline-shift:top; position:relative; left:-15px">z</sup>
+    </td>
     <td style="vertical-align: top; padding-left:0px; padding-right:0px">
       <table>
-        <tr style="border-bottom: 1px solid white">
+        <tr style="border-bottom: 2px solid white">
           <td style="text-align: center">
 dx
         </td></tr>
         <tr><td style="text-align: center">
-ln &#124; x &#124;
+ln x
         </td></tr>
       </table>
     </td>
