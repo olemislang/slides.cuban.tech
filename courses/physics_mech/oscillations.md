@@ -381,11 +381,11 @@ F<sub style="font-size:50%">x</sub> = &minus; mg sin &theta;
 
 ---
 
-## P&eacute;ndulo simple
+## P&eacute;ndulo simple lineal
 
-![Din&aacute;mica del p&eacute;ndulo](../../img/pendulum_dyn.png)
+![Gr&aacute;fica de y = sin x vs y = x](../../img/sin_linear_aprox.png)
 
-- &Aacute;ngulos peque&ntilde;os sin &theta; &simeq; &theta;
+- &Aacute;ngulos peque&ntilde;os : &nbsp;&nbsp; sin &theta; &simeq; &theta;
 
 <table>
   <tr>
@@ -409,14 +409,6 @@ x
     </td>
   </tr>
 </table>
-
---
-
-## P&eacute;ndulo simple
-
-![Din&aacute;mica del p&eacute;ndulo](../../img/pendulum_dyn.png)
-
-- &Aacute;ngulos peque&ntilde;os sin &theta; &simeq; &theta;
 
 <table>
   <tr>
