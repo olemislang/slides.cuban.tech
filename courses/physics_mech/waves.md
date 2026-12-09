@@ -222,7 +222,7 @@ k
   <tr>
     <td style="vertical-align: top; padding-left:0px">
       <table>
-        <tr style="border-bottom: 1px solid white"><td>
+        <tr style="border-bottom: 2px solid white"><td>
 &part;&sup2;y
         </td></tr>
         <tr><td>
@@ -734,7 +734,421 @@ v
 
 ---
 
-## Ondas sonoras
+## Ondas longitudinales
+
+![Ondas de presi&oacute;n en un tubo](../../img/wave_long.png)
+
+- Compresiones: Alta densidad (presi&oacute;n)
+- Enrarecimientos : Baja densidad (presi&oacute;)
 
 ---
+
+## Ondas de presi&oacute;n. Variables
+
+![Variables de onda longitudinal](../../img/wave_long_vars.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+&Delta;&rho; = &Delta;p
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+&rho;<sub style="font-size:50%">0</sub>
+        </td></tr>
+        <tr><td>
+B
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Ondas de desplazamiento
+
+![Elemento infinitesimal de una onda de presi&oacute;n](../../img/wave_long_dV.png)
+
+s(x, t) : Desplazamiento del elemento de volumen
+
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+&rho; = 
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white">
+          <td style="text-align:center">
+&rho;<sub style="font-size:50%">0</sub>
+          </td>
+        </tr>
+        <tr><td>
+1 + &part;s/&part;x
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+--
+
+## Ondas de desplazamientos
+
+![Elemento infinitesimal de una onda de presi&oacute;n](../../img/wave_long_dV.png)
+
+&rho; = &rho;<sub style="font-size:50%">0</sub> (1 - &part;s/&part;x)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+&Delta;&rho; = &rho;<sub style="font-size:50%">0</sub>
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+&part;s
+        </td></tr>
+        <tr><td>
+&part;x
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+
+- Desplazamientos peque&ntilde;os
+
+---
+
+## Ecuaci&oacute;n onda de presi&oacute;n
+
+![Ondas de presi&oacute;n en un tubo](../../img/wave_long.png)
+
+s(x, t) = s<sub style="font-size:50%">m</sub> cos(kx - &omega;t) 
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+s<sub style="font-size:50%">m</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+&Delta;&rho;<sub style="font-size:50%">m</sub> 
+        </td></tr>
+        <tr><td>
+k&rho;<sub style="font-size:50%">0</sub> 
+        </td></tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+= 
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+&Delta;p<sub style="font-size:50%">m</sub> 
+        </td></tr>
+        <tr><td>
+kB
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Velocidad del sonido
+
+<div style="display:inline-block; background-color:white">
+![Velocidades del sonido por alturas en la atm&oacute;sfera](../../img/cmp_atm.webp)
+</div>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+v =
+    </td>
+    <td style="font-size:350%; vertical-align:middle; padding-left:0px; padding-right:0px">
+&radic;
+    </td>
+    <td style="vertical-align: middle; padding:0px">
+      <table>
+        <tr style="border-top: 2px solid; border-bottom: 1px solid white"><td>
+B
+        </td></tr>
+        <tr><td>
+&rho;<sub style="font-size:50%">0</sub>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+--
+
+## Ejemplos de velocidad del sonido
+
+---
+
+## Potencia e intensidad de ondas sonoras
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+P =
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+Av(&Delta;p<sub style="font-size:50%">m</sub>)&sup2;
+        </td></tr>
+        <tr>
+          <td style="text-align:center">
+B
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+sin&sup2; (kx &minus; &omega;t)
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+P<sub style="font-size:50%">avg</sub> =
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+Av(&Delta;p<sub style="font-size:50%">m</sub>)&sup2;
+        </td></tr>
+        <tr>
+          <td style="text-align:center">
+`2`B
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+=
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+A(&Delta;p<sub style="font-size:50%">m</sub>)&sup2;
+        </td></tr>
+        <tr>
+          <td style="text-align:center">
+`2`&rho;v
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+I
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+P<sub style="font-size:50%">avg</sub>
+        </td></tr>
+        <tr>
+          <td style="text-align:center">
+A
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+=
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+(&Delta;p<sub style="font-size:50%">m</sub>)&sup2;
+        </td></tr>
+        <tr>
+          <td style="text-align:center">
+`2`&rho;v
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Nivel de sonido
+
+![Rangos de audici&oacute;n](../../img/sound_levels.png)
+
+- Respuesta del o&iacute;do humano al sonido
+  * apr&oacute;ximadamente logar&iacute;tmica
+- I<sub style="font-size:50%">0</sub> = 10<sup style="font-size:50%">&minus;12</sup> W/m&sup2;
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
+SL = 10 log
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 1px solid white"><td>
+I
+        </td></tr>
+        <tr><td>
+I<sub style="font-size:50%">0</sub>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+--
+
+## Ejemplos de intensidades de sonido
+
+---
+
+## Ondas de presi&oacute;n estacionarias
+
+![Patrones estacionarios de presi&oacute;n](../../img/wave_standing_long.png)
+
+---
+
+## Cuerdas vibrantes
+
+![Frentes de onda y espectro](../../img/sound_strings.png)
+
+- f<sub style="font-size:50%">1</sub> = 440 Hz
+
+--
+
+## Modos de resonancia. Cuerdas
+
+![Frentes de onda y espectro](../../img/res_strings.png)
+
+---
+
+## Columnas de aire vibrantes
+
+![Frentes de onda y espectro](../../img/sound_air.png)
+
+- f<sub style="font-size:50%">1</sub> = 440 Hz
+
+---
+
+## Modos de resonancia. Membran&oacute;fonos
+
+![Frentes de onda y espectro](../../img/res_membrane.png)
+
+---
+
+## Modulaci&oacute;n de amplitud
+
+![Envolvente sinusoidal](../../img/sound_am.png)
+
+---
+
+## Efecto Doppler
+
+Fuente en reposo. Receptor en movimiento
+
+![Diagrama de ondas. Fuente en reposo](../../img/sound_doppler_srcrest.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px">
+f' = f
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white"><td>
+v &plusmn; v<sub style="font-size:50%">O</sub>
+        </td></tr>
+        <tr>
+          <td style="text-align:center">
+v
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Efecto Doppler
+
+Fuente en movimiento. Receptor en reposo
+
+![Diagrama de ondas. Fuente en movimiento](../../img/sound_doppler_srcmov.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px">
+f' = f
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white">
+          <td style="text-align:center">
+v
+          </td>
+        </tr>
+        <tr>
+          <td>
+v &plusmn; v<sub style="font-size:50%">S</sub>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Efecto Doppler
+
+Fuente en movimiento. Receptor en movimiento
+
+![Diagrama de ondas. Fuente en movimiento](../../img/sound_doppler_srcmov.png)
+
+<table>
+  <tr>
+    <td style="vertical-align:middle; padding-left:0px">
+f' = f
+    </td>
+    <td style="vertical-align: top; padding-left:0px">
+      <table>
+        <tr style="border-bottom: 2px solid white">
+          <td style="text-align:center">
+v &plusmn; v<sub style="font-size:50%">O</sub>
+          </td>
+        </tr>
+        <tr>
+          <td>
+v &mnplus; v<sub style="font-size:50%">S</sub>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
