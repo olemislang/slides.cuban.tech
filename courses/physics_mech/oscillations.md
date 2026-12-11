@@ -307,77 +307,11 @@ I
 
 ![Din&aacute;mica del p&eacute;ndulo](../../img/pendulum_dyn.png)
 
-- Sistema de coordenadas giratorio
-  * Eje y : direcci&oacute;n del hilo
-  * Eje x : Tangente a la trayectoria
+- Eje y : direcci&oacute;n del hilo
+- Eje x : Tangente a la trayectoria
+- [Sistema no lineal](nonlinear_chaos.html)
 
 F<sub style="font-size:50%">x</sub> = &minus; mg sin &theta;
-
---
-
-## P&eacute;ndulo simple
-
-![Din&aacute;mica del p&eacute;ndulo](../../img/pendulum_dyn.png)
-
-<table>
-  <tr>
-    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
-<small>T = 2&pi;</small>
-    </td>
-    <td style="font-size:350%; vertical-align:top; padding:0px;">
-&radic;
-    </td>
-    <td style="border-top: 2px solid; vertical-align: top; padding-left:0px">
-      <table>
-        <tr style="border-bottom: 2px solid white"><td>
-<small>L</small>
-        </td></tr>
-        <tr><td>
-<small>g</small>
-        </td></tr>
-      </table>
-    </td>
-    <td style="font-size:250%; vertical-align:middle; padding-left:0px; padding-right:0px">
-(
-    </td>
-    <td style="vertical-align:middle; padding-left:0px">
-<small>`1` +</small>
-    </td>
-    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
-      <table>
-        <tr style="border-bottom: 2px solid white"><td>
-<small>`1`</small>
-        </td></tr>
-        <tr><td>
-<small>`2`&sup2;</small>
-        </td></tr>
-      </table>
-    </td>
-    <td style="vertical-align:middle">
-<small>sin&sup2; &frac12;&theta;<sub style="font-size:50%; baseline-shift:sub">m</sub> +</small>
-    </td>
-    <td style="vertical-align: top; padding-left:0px; padding-right:0px">
-      <table>
-        <tr style="border-bottom: 2px solid white"><td>
-<small>`3`&sup2;</small>
-        </td></tr>
-        <tr><td>
-<small>`2`&sup2;`4`&sup2;</small>
-        </td></tr>
-      </table>
-    </td>
-    <td style="vertical-align:middle; padding-right:0px;">
-<small>sin&sup2; &frac12;&theta;<sub style="font-size:50%; baseline-shift:sub">m</sub></small>
-    </td>
-    <td style="vertical-align:middle; padding-left:0px; padding-right:0px">
-<small>+ &hellip;</small>
-    </td>
-    <td style="font-size:250%; vertical-align:middle; padding-left:0px; padding-right:0px">
-)
-    </td>
-  </tr>
-</table>
-
 
 ---
 
@@ -874,7 +808,7 @@ G
       </table>
     </td>
     <td style="vertical-align:middle">
-cos (w'' t - &beta;)
+cos (&omega;'' t - &beta;)
     </td>
   </tr>
 </table>

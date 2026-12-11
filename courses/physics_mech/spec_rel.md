@@ -265,7 +265,7 @@ t - ux/`c`<sup style="font-size:50%">2</sup>
   </tr>
 </table>
 
-- Speed parameter
+- Par&aacute;metro de velocidad
 
 &beta; = u/`c`
 
