@@ -81,6 +81,12 @@ f(x<sub style="font-size:50%">0</sub> + &Delta;x) - f(x<sub style="font-size:50%
 
 ---
 
+## Derivadas de funciones elementales
+
+![Tabla de derivadas](../../img/diff_ex1.jpg)
+
+---
+
 ## Diferencial.
 
 - Sea f : &reals; &rarr; &reals; una funci&oacute;n
